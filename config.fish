@@ -17,6 +17,7 @@ end
 fish_add_path $HOME/.cargo/bin
 fish_add_path $HOME/.local/bin
 fish_add_path $HOME/.pub-cache/bin
+fish_add_path $HOME/.ghcup/bin/
 
 # neovim
 set -x EDITOR nvim
